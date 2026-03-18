@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Noto Serif SC", "Songti SC", "STSong", "华文宋体", serif;
+}
+
+body {
+  background-color: #030305;
+  color: #e4e4e7;
+  -webkit-font-smoothing: antialiased;
+}
